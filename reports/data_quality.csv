@@ -1,0 +1,9 @@
+step,rows,revenue
+raw,1067371,19287250.57
+removed: sheet overlap,22523,377488.45
+removed: missing Customer ID,235287,2566093.08
+"removed: non-product code (postage, fees, manual)",3673,-68247.54
+removed: zero or negative price,60,0.0
+kept,805828,16411916.58
+of which sales,788187,17124926.23
+of which cancellations,17641,-713009.65

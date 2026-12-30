@@ -1,0 +1,10 @@
+policy,targeted,spent,net_profit,roi,test_cutoff
+A. Heuristic (recency),429,6435.0,-6435.0,-1.0,2011-03-15
+B. Churn-only,429,6435.0,-6431.23,-0.999,2011-03-15
+C. Expected value,429,6435.0,7267.21,1.129,2011-03-15
+A. Heuristic (recency),432,6480.0,-6480.0,-1.0,2011-06-13
+B. Churn-only,432,6480.0,-6452.01,-0.996,2011-06-13
+C. Expected value,432,6480.0,15202.77,2.346,2011-06-13
+A. Heuristic (recency),430,6450.0,-6450.0,-1.0,2011-09-11
+B. Churn-only,430,6450.0,-6447.91,-1.0,2011-09-11
+C. Expected value,430,6450.0,7100.91,1.101,2011-09-11
