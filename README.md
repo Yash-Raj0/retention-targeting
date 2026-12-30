@@ -1,6 +1,6 @@
 # Retention targeting on UCI Online Retail II
 
-Live app: ADD LINK
+Live app: https://retention-targeting-nctdrxvdebxmtsusalmnry.streamlit.app/
 
 ## Run
     pip install -r requirements-dev.txt
